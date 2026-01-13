@@ -1,0 +1,12 @@
+{
+  "name": "support",
+  "version": "1.0.0",
+  "description": "Api de gerenciamento de tickets de suporte",
+  "main": "src/server.js",
+  "types": "module",
+  "scripts": {
+    "dev": "node --watch src/server.js"
+  },
+  "author": "Roberto Kennedy",
+  "license": "ISC"
+}
