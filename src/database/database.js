@@ -4,6 +4,7 @@ const DATABASE_PATH = new URL("db.json", import.meta.url);
 
 export class Database {
   #database = {};
+
   constructor() {
     fs.readFile(DATABASE_PATH, "utf8")
       .then((data) => {
@@ -25,5 +26,10 @@ export class Database {
     }
     this.#persist()
    
+  }
+
+  select(table){
+    let data = this.#database[table]?? []
+    return data
   }
 }
